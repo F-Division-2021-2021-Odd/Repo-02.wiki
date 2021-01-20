@@ -6,7 +6,7 @@ An automatic item dispensing machine, which can also be called as a vending mach
 |------|---------|-------|--------|
 |1.|What machine do you want?|An automatic item dispensing machine|O|
 |2.|What should your machine dispense?|Nuts|F|
-|3.|What is your budget?|5000|C|
+|3.|What is your budget?|Within Rs5000|C|
 |4.|What should be the size of the machine?|1ft* 1ft* 1.5ft|C|
 |5.|Should the machine be portable or fixed?|Portable|O|
 |6.|Weight of the machine|4kg|C
