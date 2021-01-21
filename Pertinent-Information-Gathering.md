@@ -5,5 +5,8 @@ An automatic item dispensing machine, which can also be called as a vending mach
 
 ## Information Sources
  (https://youtu.be/BHQBsswUeT0)  
-In this particular video, we get the idea on what are the components used in building the machine, how to build the machine and how or on what principle the machine works. 
+In this particular video, we get the idea on what are the components used in building the machine, how to build the machine and how or on what principle the machine works.
+
+(https://st4.depositphotos.com/39759464/40643/v/950/depositphotos_406438430-stock-illustration-vending-machine-detailed-rounded-lineal.jpg) 
+This is a basic illustration that shows how the item dispensing machine may look like. 
 
