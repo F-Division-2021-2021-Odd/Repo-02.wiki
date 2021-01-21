@@ -1,5 +1,5 @@
 # Need Statement
-An automatic item dispensing machine, which can also be called as a vending machine, dispenses different items. As the owner wants the nuts to be dispensed faster, there is a need of an automatic machine.
+An automatic item dispensing machine, which can also be called as a vending machine, dispenses different items. In our case, we are building a machine which dispenses nuts of different sizes.As the owner wants the nuts to be dispensed faster, there is a need of an automatic machine.
 
 ## Questions and Answers 
 |Sl No.|Questions|Answers|Category|
