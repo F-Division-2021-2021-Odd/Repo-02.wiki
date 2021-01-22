@@ -37,4 +37,4 @@ List of the functions that are to be performed by the machine
 |7.|LED to indicate the machine is on/off|
 |8.|Place to dispense the nuts|
 |9.|Dispense the nuts|
-|10.|
+|10.|Hold the dispensing machine|
