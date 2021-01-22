@@ -21,4 +21,18 @@ Objectives from the literature survey
 |------|----------|
 |1.|The machine should be portable|
 |2.|The machine must be rectangular in shape|
-|3.| 
+|3.|
+
+### Version 2
+List of the functions that are to be performed by the machine
+|Sl No.|Functions|
+|1.|On/Off System|
+|2.|Provision to provide input for the users|
+|3.|Hold the nuts|
+|4.|Provision to select the particular type of nuts|
+|5.|Refill the nuts|
+|6.|Alert the owner when there are no nuts available to be dispensed|
+|7.|LED to indicate the machine is on/off|
+|8.|Place to dispense the nuts|
+|9.|Dispense the nuts|
+|10.|
