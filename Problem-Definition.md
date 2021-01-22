@@ -14,3 +14,11 @@ An automatic item dispensing machine, which can also be called as a vending mach
 |8.|Should the machine work on electricity or battery?|Electricity|O|
 |9.|Shape of the machine|Rectangular|O|
 |10.|How early do you want it?|4 months|C|
+
+### Version 1
+Objectives from the literature survey
+|Sl No.|Objectives|
+|------|----------|
+|1.|The machine should be portable|
+|2.|The machine must be rectangular in shape|
+|3.| 
