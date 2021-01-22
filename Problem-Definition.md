@@ -38,3 +38,6 @@ List of the functions that are to be performed by the machine
 |8.|Place to dispense the nuts|
 |9.|Dispense the nuts|
 |10.|Hold the dispensing machine|
+
+### Version 3
+Constraints 
