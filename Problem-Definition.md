@@ -26,6 +26,7 @@ Objectives from the literature survey
 ### Version 2
 List of the functions that are to be performed by the machine
 |Sl No.|Functions|
+|------|---------|
 |1.|On/Off System|
 |2.|Provision to provide input for the users|
 |3.|Hold the nuts|
