@@ -21,7 +21,8 @@ Objectives from the literature survey
 |------|----------|
 |1.|The machine should be portable|
 |2.|The machine must be rectangular in shape|
-|3.|
+|3.|The machine should work on electricity|
+|4.|
 
 ### Version 2
 List of the functions that are to be performed by the machine
