@@ -40,4 +40,11 @@ List of the functions that are to be performed by the machine
 |10.|Hold the dispensing machine|
 
 ### Version 3
-Constraints 
+Constraints that are to be applied to the machine
+|Sl No.|Constraints|
+|------|-----------|
+|1.|The budget should be within Rs5000|
+|2.|The size of the machine should not exceed 1ft* 1ft* 1.5ft|
+|3.|Weight of the machine should not exceed 4kg|
+|4.|Size of the nuts-3mm,5mm,7mm,10mm|
+|5.|
