@@ -7,18 +7,15 @@ An automatic item dispensing machine, which can also be called as a vending mach
 |1.|What machine do you want?|An automatic item dispensing machine|O|
 |2.|What should your machine dispense?|Nuts|F|
 |3.|What is your budget?|Within Rs5000|C|
-|4.|Provision to provide input for the users|F|
-|5.|Hold the nuts|F|
-|6.|Provision to select the particular type of nuts|F|
-|7.|What mechanism you want when the machine is left with no nuts?|Manual refill of the nuts|F|
-|8.|What should be the size of the machine?|1ft* 1ft* 1.5ft|C|
-|9.|Should the machine be portable or fixed?|Portable|O|
-|10.|When there are no nuts available what is the type of indication you want?|LED|F|
-|11.|Weight of the machine|Less than 4kg|C|
-|12.|What should be the size of the nuts?|3mm, 5mm, 7mm, 10mm|C|
-|13.|Should the machine work on electricity or battery?|Electricity|O|
-|14.|Shape of the machine|Rectangular|O|
-|15.|How early do you want it?|4 months|C|
+|4.|What mechanism you want when the machine is left with no nuts?|Manual refill of the nuts|F|
+|5.|What should be the size of the machine?|1ft* 1ft* 1.5ft|C|
+|6.|Should the machine be portable or fixed?|Portable|O|
+|7.|When there are no nuts available what is the type of indication you want?|LED|F|
+|8.|Weight of the machine|Less than 4kg|C|
+|9.|What should be the size of the nuts?|3mm, 5mm, 7mm, 10mm|C|
+|10.|Should the machine work on electricity or battery?|Electricity|O|
+|11.|Shape of the machine|Rectangular|O|
+|12.|How early do you want it?|4 months|C|
 
 ### Version 1
 Objectives from the literature survey
