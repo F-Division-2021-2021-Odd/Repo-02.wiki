@@ -44,6 +44,11 @@ Constraints that are to be applied to the machine
 |Sl No.|Constraints|
 |------|-----------|
 |1.|The budget should be within Rs5000|
-|2.|The size of the machine should not exceed 1ft* 1ft* 1.5ft|
+|2.|The size of the machine should not exceed 1.5ft* 1ft* 1.5ft|
 |3.|Weight of the machine should not exceed 4kg|
 |4.|Size of the nuts-3mm,5mm,7mm,10mm|
+
+### Description
+
+Build an automatic item dispensing machine which dispenses nuts of different sizes. The machine should be within the size of 1.5ft*1ft*1.5ft,it should be portable.The weight of the machine should not exceed 4 kg and 
+The shape of the machine should be rectangle .The size of nuts must be 3mm,5mm,7mm,10.The Machine should run on electricity .There should be provision to refill the nuts which must be manual.and when there are no nuts in the machine ,there should be indication (led) .The project should be completed within 4 months.
