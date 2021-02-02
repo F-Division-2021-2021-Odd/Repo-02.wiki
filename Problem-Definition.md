@@ -6,13 +6,13 @@ An automatic item dispensing machine, which can also be called as a vending mach
 |------|---------|-------|--------|
 |1.|What machine do you want?|An automatic item dispensing machine|O|
 |2.|What should your machine dispense?|Only nuts|C|
-|3.|What is your budget?|Within Rs5000|C|
+|3.|What is your budget?|Within Rs4000|C|
 |4.|What should be the size of the machine?|1ft* 1ft* 1.5ft|C|
 |5.|Should the machine be portable or fixed?|Portable|O|
 |6.|When there are no nuts available what is the type of indication you want?|LED|F|
 |7.|Weight of the machine|Less than 4kg|C|
 |8.|What should be the size of the nuts?|3mm, 5mm, 7mm, 10mm|C|
-|9.|Do you want power backup?|yes|O|
+|9.|Do you want power backup?|Yes|O|
 |10.|How early do you want it?|4 months|C|
 
 ### Version 1
@@ -41,12 +41,12 @@ List of the functions that are to be performed by the machine
 Constraints that are to be applied to the machine
 |Sl No.|Constraints|
 |------|-----------|
-|1.|The budget should be within Rs5000|
+|1.|The budget should be within Rs4000|
 |2.|The size of the machine should not exceed 1ft* 1ft* 1.5ft|
 |3.|Weight of the machine should not exceed 4kg|
 |4.|Size of the nuts-3mm,5mm,7mm,10mm|
 
 ### Description
 
-Build an automatic item dispensing machine which dispenses nuts of different sizes. The machine should be within the size of 1ft* 1ft* 1.5ft, it should be portable.The weight of the machine should not exceed 4 kg and 
-the shape of the machine should be rectangle. The size of nuts must be 3mm,5mm,7mm,10.The Machine should run on electricity. There should be provision to refill the nuts which must be manual and when there are no nuts in the machine, there should be indication (LED). The cost of the machine should not exceed 5000rupees. The project should be completed within 4 months.
+Build an automatic nuts dispensing machine which dispenses nuts of different sizes. The machine should be within the size of 1ft* 1ft* 1.5ft, it should be portable. The weight of the machine should not exceed 4 kg and 
+the shape of the machine should be rectangle. The size of nuts must be 3mm,5mm,7mm,10.The Machine should run on electricity. There should be provision to refill the nuts which must be manual and when there are no nuts in the machine, there should be indication (LED). The cost of the machine should not exceed 4000rupees. The project should be completed within 4 months.
