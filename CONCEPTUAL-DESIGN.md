@@ -6,7 +6,7 @@
 ## Morphological Chart
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
-|Machine On/Off| | | | |
+|Machine On/Off|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/switch%201.png?raw=true) | | | |
 |Input| | | | |
 |Dispensing| | | | |
 |Check availability of nuts| | | | |
