@@ -9,7 +9,7 @@
 |Machine On/Off|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/switch%201.png?raw=true) | ![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/switch%202.png?raw=true)| | |
 |Input|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/keypad.png?raw=true) | | | |
 |Dispensing| | | | |
-|Check availability of nuts| | | | |
+|Check availability of nuts|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/led1.png?raw=true) | | | |
 
  
 
