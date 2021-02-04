@@ -9,7 +9,7 @@
 |Machine On/Off|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/switch%201.png?raw=true)switch | ![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/switch%202.png?raw=true)|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/switch3.png?raw=true) | ![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/switch4.png?raw=true)|
 |Input|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/keypad.png?raw=true)key pad |![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/key%20board.png)key board | | |
 |Dispensing|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/pick.png?raw=true) Pick and place |![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/Conveyor%20belt.png?raw=true)Conveyor belt|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/Rack%20and%20pinion.png?raw=true)Rack and pinion|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/Spring%20mechanism.png?raw=true)Spring mechanism |
-|Check availability of nuts|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/led1.png?raw=true) | ![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/buzzer.png)buzzer| -| -|
+|Check availability of nuts|![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/led1.png?raw=true)LED | ![](https://github.com/F-Division-2021-2021-Odd/Repo-02/blob/main/buzzer.png)buzzer| -| -|
 
  
 
