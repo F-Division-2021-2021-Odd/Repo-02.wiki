@@ -35,6 +35,7 @@ This is vending machine for beginners which includes Arduino/Raspberry Pi or any
 This is little complex type vending machine which vends many different things such as cigarettes, chocolates, grocery, lottery tickets, etc., This involves huge programming to Arduino to perform the specific and multi function. This involves DC motors, modules, bread board and IC chips which synchronise to perform the specific function.
 
 ![](https://camo.githubusercontent.com/bb172fed96659ba9fc3550748a5431cd10c7b61d14e5d254af528b3211e55ee5/68747470733a2f2f692e7974696d672e636f6d2f76692f2d67646d373150316b39632f687164656661756c742e6a70673f7371703d2d6f61796d77456a434e4143454c774253467279713471704178554941525541414141414741456c41414449516a3041674b4a446541453d2672733d414f6e34434c446a4b4b63635277344e6f4a7748436f5461687265393538565f4c41)
+
 2.What are the existing solutions to the problems?
 
 
