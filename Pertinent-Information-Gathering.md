@@ -22,14 +22,19 @@ Youtube Videos
 
 This is simple vending machine which involves only mechanical system that is when coin is inserted the trigger is released and when the trigger is pulled the chocolate comes out. This is the simple concept of vending machine.
 
+![](https://camo.githubusercontent.com/5fda04b1088466d6fd4d3099b820d3f85de4aae2aa3af94d0ad8037902aace6e/68747470733a2f2f692e7974696d672e636f6d2f76692f576e5a3650594b327979552f687164656661756c742e6a70673f7371703d2d6f61796d77456a434e4143454c774253467279713471704178554941525541414141414741456c41414449516a3041674b4a446541453d2672733d414f6e34434c4370457941545556396c39353539344c733153454143554f707a6f51)
+
 
 
 This is vending machine for beginners which includes Arduino/Raspberry Pi or any other programmable platform to control the machine by uploading certain program to the programmable platform and by connecting motors and certain module which synchronise each other to perform the function.
+
+![](https://camo.githubusercontent.com/44a869f4764d754ee518df0e18cdc5e90cd73fef72896b18f60f7b4dcf98cc64/68747470733a2f2f692e7974696d672e636f6d2f76692f42485142737377556554302f687164656661756c742e6a70673f7371703d2d6f61796d77456a434e4143454c774253467279713471704178554941525541414141414741456c41414449516a3041674b4a446541453d2672733d414f6e34434c4159436568506d5a39395053755f4c6c71627263304b314a384b4b51)
 
 
 
 This is little complex type vending machine which vends many different things such as cigarettes, chocolates, grocery, lottery tickets, etc., This involves huge programming to Arduino to perform the specific and multi function. This involves DC motors, modules, bread board and IC chips which synchronise to perform the specific function.
 
+![](https://camo.githubusercontent.com/bb172fed96659ba9fc3550748a5431cd10c7b61d14e5d254af528b3211e55ee5/68747470733a2f2f692e7974696d672e636f6d2f76692f2d67646d373150316b39632f687164656661756c742e6a70673f7371703d2d6f61796d77456a434e4143454c774253467279713471704178554941525541414141414741456c41414449516a3041674b4a446541453d2672733d414f6e34434c446a4b4b63635277344e6f4a7748436f5461687265393538565f4c41)
 2.What are the existing solutions to the problems?
 
 
