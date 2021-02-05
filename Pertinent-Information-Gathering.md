@@ -33,7 +33,7 @@ This is little complex type vending machine which vends many different things su
 2.What are the existing solutions to the problems?
 
 
-The vending machine are used in offices, school and in factories for labourers. At beginning there were security issues which concern about money which instead put the client in loss. That problem was solved using coin validator.As coin was valid the commodity which has to be purchased would come.
+The vending machine are used in offices, school and in factories for labourers. At beginning there were security issues which concern about money which instead put the client in loss. That problem was solved using coin validator. As coin was valid the commodity which has to be purchased would come.
 
 
 
@@ -45,6 +45,7 @@ Later on in office they used special ID cards for employees so that they could t
 In the above vending machine there consists of Arduino Board which controls specific function that is accepting and validating the coin then process it and lets the customer to choose what can be bought through the entered money.Then it processes and give out the thing that the customer intern selected and gives the bill and change back to the customer.
 
 The referred websites are as follows
+
 1.Wiki
 
 2.Encylopedia
